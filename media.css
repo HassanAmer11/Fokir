@@ -1,0 +1,105 @@
+@media screen and (max-width: 1200px) {
+    .container {
+        width: 90%;
+    }
+
+    .about-area .container .about-text .about-content {
+        margin: 0px;
+        padding: 2rem;
+    }
+
+    .about-area .container .about-item .out-layer {
+        border: none;
+        border-radius: 0px;
+        margin: 0px;
+    }
+
+    .about-area .container .about-item .out-layer img {
+        width: 100%;
+        border-radius: 0px;
+        position: relative;
+        top: 0;
+        left: 0;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .topnav .container .nav-items {
+        display: none;
+    }
+
+    .topnav a.icon {
+        display: block;
+    }
+
+    .topnav.responsive .container .nav-items {
+        display: flex;
+        flex-direction: column;
+        flex-basis: 100%;
+        gap: 0.5rem;
+        padding: 0;
+    }
+
+    .about-area .container {
+        flex-direction: column;
+    }
+
+    .about-area .container .about-item {
+        width: 60%;
+    }
+
+    .about-area .container .about-text .about-content {
+        margin: 0px;
+        padding: 0px;
+    }
+
+    .Our-Services .card {
+        width: 50%;
+    }
+
+    .Our-Portfolio .container .card {
+        width: 50%;
+    }
+
+    .counts .container .count-item {
+        width: 50%;
+    }
+
+    .Feedback .card {
+        padding: 2rem;
+    }
+
+    .Feedback .card .card-left {
+        width: 100%;
+    }
+
+    .Feedback .card .card-right {
+        width: 100%;
+    }
+
+    .header-section .container h1 {
+        font-size: 36px;
+    }
+
+
+
+}
+
+@media screen and (max-width: 600px) {
+    .Our-Services .card {
+        width: 100%;
+    }
+
+    .Our-Portfolio .container .card {
+        width: 100%;
+    }
+
+    .counts .container .count-item {
+        width: 100%;
+    }
+
+    .Our-Blog .container .card {
+        width: 100%;
+    }
+
+}
